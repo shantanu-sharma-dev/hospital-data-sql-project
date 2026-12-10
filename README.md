@@ -13,7 +13,6 @@ Hospitals need to understand patient load, doctor availability, length of stay, 
 | Database | PostgreSQL |
 | Dataset | 100 admission records, 10 hospitals, 10 cities, 10 departments (January to December 2023) |
 | Queries | 10 analytical queries |
-| Dashboard | HTML + Chart.js, with filters for hospital, city, and department |
 
 ---
 
@@ -70,7 +69,7 @@ ORDER BY avg_expense_per_day DESC;
 
 ## Dashboard
 
-`Hospital_operations_dashboard.html` turns the query results into an interactive view.
+`https://shantanu-sharma-dev.github.io/hospital-data-sql-project/hospital-dashboard.html`
 
 - **Filters:** hospital, city, and department, with a reset button
 - **KPIs:** total medical expenses, patients treated, expense per patient, average length of stay, patients per doctor
@@ -82,17 +81,6 @@ The dashboard loads Chart.js from a CDN, so an internet connection is needed to 
 
 ---
 
-## Repository Structure
-
-```
-hospital-data-sql-project/
-├── Master SQL project on hospital data.sql   # table creation + 10 queries
-├── Hospital_operations_dashboard.html        # interactive dashboard
-└── README.md
-```
-
----
-
 ## How to Run
 
 **SQL**
@@ -100,10 +88,6 @@ hospital-data-sql-project/
 2. Run the `CREATE TABLE` statement from the `.sql` file.
 3. Load your data into `Hospital_data` (`INSERT` statements or the pgAdmin import tool).
 4. Run the queries one by one and review the output.
-
-**Dashboard**
-- Download `Hospital_operations_dashboard.html` and open it in any browser, or
-- View it online through GitHub Pages (Settings → Pages → deploy from the `main` branch).
 
 ---
 
