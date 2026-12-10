@@ -2,6 +2,8 @@
 
 An end-to-end SQL project on hospital data using **PostgreSQL**. It covers table design with data-integrity constraints, 10 analytical queries, and an interactive dashboard that presents the results.
 
+**Live dashboard:** file:///D:/Hospital%20operations%20dashboard.html
+
 ---
 
 ## Project Overview
@@ -88,10 +90,6 @@ ORDER BY avg_expense_per_day DESC;
 3. Load your data into `Hospital_data` (`INSERT` statements or the pgAdmin import tool).
 4. Run the queries one by one and review the output.
 
-**Dashboard**
-- Download `Hospital_operations_dashboard.html` and open it in any browser, or
-- View it online through GitHub Pages (Settings → Pages → deploy from the `main` branch).
-
 ---
 
 ## Skills Demonstrated
@@ -102,3 +100,4 @@ ORDER BY avg_expense_per_day DESC;
 - Date calculations and `DATE_TRUNC` for monthly trends
 - Safe calculations with `NULLIF` and `ROUND`
 - Turning query results into a dashboard
+
