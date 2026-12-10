@@ -2,8 +2,6 @@
 
 An end-to-end SQL project on hospital data using **PostgreSQL**. It covers table design with data-integrity constraints, 10 analytical queries, and an interactive dashboard that presents the results.
 
-**Live Dashboard Link:** `file:///D:/Hospital%20operations%20dashboard.html`
-
 ---
 
 ## Project Overview
@@ -72,13 +70,26 @@ ORDER BY avg_expense_per_day DESC;
 
 ## Dashboard
 
-`file:///D:/Hospital%20operations%20dashboard.html` turns the query results into an interactive view.
+`Hospital_operations_dashboard.html` turns the query results into an interactive view.
 
 - **Filters:** hospital, city, and department, with a reset button
 - **KPIs:** total medical expenses, patients treated, expense per patient, average length of stay, patients per doctor
 - **Charts:** monthly expenses and patients, length-of-stay distribution, expenses by department, patients by city
 - **Hospital comparison table:** ranked by total expenses
 - **Key takeaways:** update automatically with the filters
+
+The dashboard loads Chart.js from a CDN, so an internet connection is needed to display the charts.
+
+---
+
+## Repository Structure
+
+```
+hospital-data-sql-project/
+├── Master SQL project on hospital data.sql   # table creation + 10 queries
+├── Hospital_operations_dashboard.html        # interactive dashboard
+└── README.md
+```
 
 ---
 
@@ -90,6 +101,10 @@ ORDER BY avg_expense_per_day DESC;
 3. Load your data into `Hospital_data` (`INSERT` statements or the pgAdmin import tool).
 4. Run the queries one by one and review the output.
 
+**Dashboard**
+- Download `Hospital_operations_dashboard.html` and open it in any browser, or
+- View it online through GitHub Pages (Settings → Pages → deploy from the `main` branch).
+
 ---
 
 ## Skills Demonstrated
@@ -100,4 +115,3 @@ ORDER BY avg_expense_per_day DESC;
 - Date calculations and `DATE_TRUNC` for monthly trends
 - Safe calculations with `NULLIF` and `ROUND`
 - Turning query results into a dashboard
-
