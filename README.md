@@ -2,7 +2,7 @@
 
 An end-to-end SQL project on hospital data using **PostgreSQL**. It covers table design with data-integrity constraints, 10 analytical queries, and an interactive dashboard that presents the results.
 
-**Live dashboard:** file:///D:/Hospital%20operations%20dashboard.html
+**Live Dashboard Link:** `file:///D:/Hospital%20operations%20dashboard.html`
 
 ---
 
@@ -72,7 +72,7 @@ ORDER BY avg_expense_per_day DESC;
 
 ## Dashboard
 
-`Hospital_operations_dashboard.html` turns the query results into an interactive view.
+`file:///D:/Hospital%20operations%20dashboard.html` turns the query results into an interactive view.
 
 - **Filters:** hospital, city, and department, with a reset button
 - **KPIs:** total medical expenses, patients treated, expense per patient, average length of stay, patients per doctor
