@@ -73,15 +73,11 @@ ORDER BY avg_expense_per_day DESC;
 
 ## Dashboard
 
-`https://shantanu-sharma-dev.github.io/hospital-data-sql-project/hospital-dashboard.html`
-
 - **Filters:** hospital, city, and department, with a reset button
 - **KPIs:** total medical expenses, patients treated, expense per patient, average length of stay, patients per doctor
 - **Charts:** monthly expenses and patients, length-of-stay distribution, expenses by department, patients by city
 - **Hospital comparison table:** ranked by total expenses
 - **Key takeaways:** update automatically with the filters
-
-The dashboard loads Chart.js from a CDN, so an internet connection is needed to display the charts.
 
 ---
 
