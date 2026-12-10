@@ -4,6 +4,10 @@ An end-to-end SQL project on hospital data using **PostgreSQL**. It covers table
 
 ---
 
+**Live dashboard:** [View the dashboard](https://shantanu-sharma-dev.github.io/hospital-data-sql-project/hospital-dashboard.html)
+
+---
+
 ## Project Overview
 
 Hospitals need to understand patient load, doctor availability, length of stay, and spending. This project answers those questions with SQL on a single table, `Hospital_data`, and visualizes the findings in a dashboard.
